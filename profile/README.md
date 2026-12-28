@@ -1,4 +1,7 @@
-# R Open Source
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/R-Open-Source/.github/main/profile/assets/wordmark-on-dark.png">
+  <img alt="R Open Source" width="254" src="https://raw.githubusercontent.com/R-Open-Source/.github/main/profile/assets/wordmark-on-light.png">
+</picture>
 
 一组原生工具，覆盖编辑、终端、办公、邮件、阅读和 Post。由 [AyasukaRan](https://github.com/AyasukaRan) 维护。
 
